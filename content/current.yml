@@ -78,7 +78,6 @@ exclude:
   - francescobianco
 
 developers:
-  - SimoneOpenapi
   - AlbertoVenanzoniAltravia
   - cipriani1194
   - FrancescoRicchiutiOpenapi
@@ -87,11 +86,12 @@ developers:
   - m4v1
   - MarcoProsperi
   - MicheleOpenApi
+  - SimoneOpenapi
 
 contributors:
-  - Aaqibhafeezkhan
   - kevin-lozada-santos
   - Deadpool2000
   - Sadia-Tasnim-Meem
   - AdityaWagh06
   - Seraphim200001
+  - Aaqibhafeezkhan

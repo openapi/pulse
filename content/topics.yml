@@ -14,10 +14,6 @@
 # in the published post. A topic without a `short` falls back to its title.
 
 topics:
-  - number: 30
-    short: The smallest thing you built
-    title: Show us the smallest useful thing you built on an API
-    url: https://github.com/orgs/openapi/discussions/30
   - number: 31
     short: Your daily API one-liner
     title: Show your terminal: the one-liner you run against an API every day
@@ -152,3 +148,7 @@ topics:
     short: Tool call broke: what do you check?
     title: What is the first thing you check when a tool call goes wrong?
     url: https://github.com/orgs/openapi/discussions/29
+  - number: 30
+    short: The smallest thing you built
+    title: Show us the smallest useful thing you built on an API
+    url: https://github.com/orgs/openapi/discussions/30

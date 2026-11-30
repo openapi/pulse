@@ -15,10 +15,6 @@
 # there is no room for more — but the published edition carries the pitch.
 
 apis:
-  - slug: oauthv2
-    name: Oauth V2
-    url: https://console.openapi.com/apis/oauthv2/info
-    about: A secure access key to all APIs, with the ability to set granular and customized usage limits.
   - slug: ai
     name: AI
     url: https://console.openapi.com/apis/ai/info
@@ -123,3 +119,7 @@ apis:
     name: Digital Signature
     url: https://console.openapi.com/apis/firma/info
     about: The API has been replaced by the endpoints available in eSignature
+  - slug: oauthv2
+    name: Oauth V2
+    url: https://console.openapi.com/apis/oauthv2/info
+    about: A secure access key to all APIs, with the ability to set granular and customized usage limits.
