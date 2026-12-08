@@ -15,10 +15,6 @@
 # there is no room for more — but the published edition carries the pitch.
 
 apis:
-  - slug: ai
-    name: AI
-    url: https://console.openapi.com/apis/ai/info
-    about: Integrate the power of language models with your company’s data to deliver accurate and contextualized answers.
   - slug: automotive
     name: Automotive
     url: https://console.openapi.com/apis/automotive/info
@@ -127,3 +123,7 @@ apis:
     name: Fintech
     url: https://console.openapi.com/apis/fintech/info
     about: Initiate, collect and verify payments and customer accounts with a single API integration
+  - slug: ai
+    name: AI
+    url: https://console.openapi.com/apis/ai/info
+    about: Integrate the power of language models with your company’s data to deliver accurate and contextualized answers.

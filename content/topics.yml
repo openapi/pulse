@@ -14,10 +14,6 @@
 # in the published post. A topic without a `short` falls back to its title.
 
 topics:
-  - number: 31
-    short: Your daily API one-liner
-    title: Show your terminal: the one-liner you run against an API every day
-    url: https://github.com/orgs/openapi/discussions/31
   - number: 32
     short: Show us your MCP server
     title: Show us your MCP server — even if it does exactly one thing
@@ -167,3 +163,7 @@ topics:
   - number: 94
     title: Testing APIs in the AI era: MCP, CLI, or tests the agent writes once?
     url: https://github.com/orgs/openapi/discussions/94
+  - number: 31
+    short: Your daily API one-liner
+    title: Show your terminal: the one-liner you run against an API every day
+    url: https://github.com/orgs/openapi/discussions/31
