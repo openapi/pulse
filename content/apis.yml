@@ -123,3 +123,7 @@ apis:
     name: Oauth V2
     url: https://console.openapi.com/apis/oauthv2/info
     about: A secure access key to all APIs, with the ability to set granular and customized usage limits.
+  - slug: fintech
+    name: Fintech
+    url: https://console.openapi.com/apis/fintech/info
+    about: Initiate, collect and verify payments and customer accounts with a single API integration

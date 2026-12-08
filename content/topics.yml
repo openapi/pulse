@@ -152,3 +152,18 @@ topics:
     short: The smallest thing you built
     title: Show us the smallest useful thing you built on an API
     url: https://github.com/orgs/openapi/discussions/30
+  - number: 90
+    title: esignature status
+    url: https://github.com/orgs/openapi/discussions/90
+  - number: 91
+    title: Diff a media API fixture without snapshotting temporary URLs
+    url: https://github.com/orgs/openapi/discussions/91
+  - number: 92
+    title: Giky API and Openapi: who uses it, and what happens when you mix them?
+    url: https://github.com/orgs/openapi/discussions/92
+  - number: 93
+    title: Is Hurl underrated, or do API test tools lose their point in the AI era?
+    url: https://github.com/orgs/openapi/discussions/93
+  - number: 94
+    title: Testing APIs in the AI era: MCP, CLI, or tests the agent writes once?
+    url: https://github.com/orgs/openapi/discussions/94

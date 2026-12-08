@@ -24,8 +24,28 @@
 # first one, so that survives.
 
 news:
+  - slug: new-chat-ai-api-integrate-gpt-claude-and-gemini-into-your-software-with-a-single-api
+    date: 2026-12-04
+    title: New CHAT AI API: integrate GPT, Claude and Gemini into your software with a single API
+    url: https://openapi.com/blog/new-chat-ai-api-integrate-gpt-claude-and-gemini-into-your-software-with-a-single-api
+    excerpt: Openapi expands its AI suite with CHAT AI, the new service for accessing leading generative Artificial Intelligence models, managing conversations and optimising costs through a single integration.
+  - slug: new-ais-and-pis-apis
+    date: 2026-12-04
+    title: New AIS and PIS APIs: access bank accounts and collect payments via API
+    url: https://openapi.com/blog/new-ais-and-pis-apis
+    excerpt: Openapi expands its Fintech suite with AIS and PIS: the new APIs to access bank accounts and collect payments through a single integration.
+  - slug: new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
+    date: 2026-12-01
+    title: New Electronic Invoicing Belgium API: send and receive invoices over the Peppol network
+    url: https://openapi.com/blog/new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
+    excerpt: Openapi expands its Invoice suite with Electronic Invoicing Belgium, the new API for sending, receiving and tracking Belgian electronic invoices over the Peppol network through a single integration.
 
 insights:
+  - slug: geocoding-and-reverse-geocoding-what-they-are-and-how-they-work
+    date: 2026-12-01
+    title: Geocoding and Reverse Geocoding: what they are and how they work
+    url: https://openapi.com/blog/geocoding-and-reverse-geocoding-what-they-are-and-how-they-work
+    excerpt: Geocoding: real-time addresses and geographic coordinates via API
 
 # Articles already relayed to Discussions. Nothing here is ever posted again,
 # and the edition each one went out with is what stops a second run of
