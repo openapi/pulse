@@ -126,4 +126,4 @@ apis:
   - slug: ai
     name: AI
     url: https://console.openapi.com/apis/ai/info
-    about: Integrate the power of language models with your company’s data to deliver accurate and contextualized answers.
+    about: Access Claude, GPT and Gemini via API, generate and read images, and connect models to your data with RAG.
