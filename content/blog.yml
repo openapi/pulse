@@ -24,11 +24,6 @@
 # first one, so that survives.
 
 news:
-  - slug: new-ais-and-pis-apis
-    date: 2026-12-04
-    title: New AIS and PIS APIs: access bank accounts and collect payments via API
-    url: https://openapi.com/blog/new-ais-and-pis-apis
-    excerpt: Openapi expands its Fintech suite with AIS and PIS: the new APIs to access bank accounts and collect payments through a single integration.
   - slug: new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
     date: 2026-12-01
     title: New Electronic Invoicing Belgium API: send and receive invoices over the Peppol network
@@ -36,11 +31,6 @@ news:
     excerpt: Openapi expands its Invoice suite with Electronic Invoicing Belgium, the new API for sending, receiving and tracking Belgian electronic invoices over the Peppol network through a single integration.
 
 insights:
-  - slug: ros-roi-and-roe-what-they-measure-and-why-they-matter
-    date: 2026-12-09
-    title: ROS, ROI and ROE: what they measure and why they matter
-    url: https://openapi.com/blog/ros-roi-and-roe-what-they-measure-and-why-they-matter
-    excerpt: A short guide to the profitability ratios Return on Sales (ROS), Return on Investment (ROI) and Return on Equity (ROE)
 
 # Articles already relayed to Discussions. Nothing here is ever posted again,
 # and the edition each one went out with is what stops a second run of
@@ -115,3 +105,9 @@ relayed:
   - slug: geocoding-and-reverse-geocoding-what-they-are-and-how-they-work
     queue: insights
     edition: 2026-W50
+  - slug: new-ais-and-pis-apis
+    queue: news
+    edition: 2026-W51
+  - slug: ros-roi-and-roe-what-they-measure-and-why-they-matter
+    queue: insights
+    edition: 2026-W51

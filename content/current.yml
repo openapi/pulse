@@ -78,7 +78,6 @@ exclude:
   - francescobianco
 
 developers:
-  - cipriani1194
   - FrancescoRicchiutiOpenapi
   - GiovanniOpenapi
   - Luca941-c
@@ -87,11 +86,12 @@ developers:
   - MicheleOpenApi
   - SimoneOpenapi
   - AlbertoVenanzoniAltravia
+  - cipriani1194
 
 contributors:
-  - Deadpool2000
   - Sadia-Tasnim-Meem
   - AdityaWagh06
   - Seraphim200001
   - Aaqibhafeezkhan
   - kevin-lozada-santos
+  - Deadpool2000

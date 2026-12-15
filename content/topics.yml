@@ -14,10 +14,6 @@
 # in the published post. A topic without a `short` falls back to its title.
 
 topics:
-  - number: 32
-    short: Show us your MCP server
-    title: Show us your MCP server — even if it does exactly one thing
-    url: https://github.com/orgs/openapi/discussions/32
   - number: 33
     short: What did you ship unasked?
     title: What did you ship this month that nobody asked for?
@@ -167,3 +163,7 @@ topics:
     short: Your daily API one-liner
     title: Show your terminal: the one-liner you run against an API every day
     url: https://github.com/orgs/openapi/discussions/31
+  - number: 32
+    short: Show us your MCP server
+    title: Show us your MCP server — even if it does exactly one thing
+    url: https://github.com/orgs/openapi/discussions/32
