@@ -167,3 +167,12 @@ topics:
     short: Show us your MCP server
     title: Show us your MCP server — even if it does exactly one thing
     url: https://github.com/orgs/openapi/discussions/32
+  - number: 102
+    title: 10 languages down, 54 to go: which one would you write the fiscal code in?
+    url: https://github.com/orgs/openapi/discussions/102
+  - number: 103
+    title: What if validation rules were a shared document instead of copied code?
+    url: https://github.com/orgs/openapi/discussions/103
+  - number: 104
+    title: Sign the guestbook: who are you, and what did you build this year?
+    url: https://github.com/orgs/openapi/discussions/104
