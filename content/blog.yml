@@ -24,18 +24,8 @@
 # first one, so that survives.
 
 news:
-  - slug: new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
-    date: 2026-12-01
-    title: New Electronic Invoicing Belgium API: send and receive invoices over the Peppol network
-    url: https://openapi.com/blog/new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
-    excerpt: Openapi expands its Invoice suite with Electronic Invoicing Belgium, the new API for sending, receiving and tracking Belgian electronic invoices over the Peppol network through a single integration.
 
 insights:
-  - slug: what-are-ai-apis-and-how-do-they-work
-    date: 2026-12-17
-    title: What are AI APIs and how do they work
-    url: https://openapi.com/blog/what-are-ai-apis-and-how-do-they-work
-    excerpt: How to automate text, chatbots and visual analysis in apps and e-commerce by integrating the best AI models via API
 
 # Articles already relayed to Discussions. Nothing here is ever posted again,
 # and the edition each one went out with is what stops a second run of
@@ -116,3 +106,9 @@ relayed:
   - slug: ros-roi-and-roe-what-they-measure-and-why-they-matter
     queue: insights
     edition: 2026-W51
+  - slug: new-electronic-invoicing-belgium-api-send-and-receive-invoices-over-the-peppol-network
+    queue: news
+    edition: 2026-W52
+  - slug: what-are-ai-apis-and-how-do-they-work
+    queue: insights
+    edition: 2026-W52
